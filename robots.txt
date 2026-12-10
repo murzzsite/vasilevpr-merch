@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/vasilevpr-merch/sitemap.xml
+Sitemap: https://merch.c-g.su/sitemap.xml
