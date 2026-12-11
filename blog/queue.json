@@ -1,0 +1,24 @@
+{
+  "site": "https://merch.c-g.su",
+  "updated": "2026-12-11",
+  "awaiting": [
+    {
+      "slug": "kak-zakazat-merch-dlya-organizacii",
+      "path": "articles/kak-zakazat-merch-dlya-organizacii.md",
+      "title": "Как заказать мерч для организации: что подготовить до расчёта",
+      "description": "Что указать в запросе на мерч с логотипом: изделия, тираж, размеры, макет, нанесение, срок и порядок оплаты. Короткий список для отдела закупок, маркетинга и кадров.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://merch.c-g.su/blog/preview/bd3487d13854/kak-zakazat-merch-dlya-organizacii/"
+    },
+    {
+      "slug": "obrazec-pered-tirazhom",
+      "path": "articles/obrazec-pered-tirazhom.md",
+      "title": "Образец перед тиражом: что проверить, пока можно исправить",
+      "description": "Как принять образец футболки, бейсболки или шоппера с логотипом: цвет, размер и место нанесения, ткань, швы, посадка и что зафиксировать письменно.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://merch.c-g.su/blog/preview/c9cbe97ba647/obrazec-pered-tirazhom/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}

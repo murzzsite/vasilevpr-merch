@@ -1,0 +1,40 @@
+{
+  "siteName": "ГК Креатив",
+  "siteUrl": "https://merch.c-g.su",
+  "lang": "ru",
+  "repo": "murzzsite/vasilevpr-merch",
+  "ref": "962Z8BE2NN",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Как заказывать мерч и сувениры с логотипом для организации: подготовка заказа, образцы, нанесение",
+  "homeTitle": "Как заказать мерч без переделок",
+  "author": {
+    "name": "ГК Креатив (Creative Group)",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Нужен расчёт партии?",
+  "ctaText": "Напишите, какие изделия, тираж и срок. Посчитаем стоимость под вашу партию.",
+  "ctaButton": "Оставить заявку на расчёт",
+  "ctaUrl": "/#calc",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 3,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html",
+    "/voprosy.html",
+    "/privacy.html"
+  ],
+  "indexNowKey": "718c221fcce4de1bcf0e1e28b1717f9b",
+  "previewSecret": "5adc7079805d803b",
+  "theme": {
+    "accent": "var(--accent)",
+    "surface": "var(--mk-surface)",
+    "ink": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--accent) 10%, #ffffff)"
+  }
+}
