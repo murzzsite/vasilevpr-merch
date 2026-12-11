@@ -261,3 +261,4 @@ h2{font-size:clamp(32px,4.6vw,64px)}
   .ring{opacity:.35;transform:scale(.7)}
   .cap,.stamp,.pv__s,.chip span{transition:none}
 }
+#calc{overflow-x:clip}
