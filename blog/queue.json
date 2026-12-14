@@ -1,7 +1,32 @@
 {
   "site": "https://merch.c-g.su",
-  "updated": "2026-12-13",
-  "awaiting": [],
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "logotip-i-nanesenie-na-merch",
+      "path": "articles/logotip-i-nanesenie-na-merch.md",
+      "title": "Логотип на мерч: что прислать подрядчику и как выбрать место нанесения",
+      "description": "Как подготовить логотип для футболок, шопперов и сувениров: файл, цвета, размер, место нанесения и что проверить на эскизе перед тиражом.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://merch.c-g.su/blog/preview/4ec057fd1b29/logotip-i-nanesenie-na-merch/"
+    },
+    {
+      "slug": "merch-dlya-byudzhetnoy-organizacii",
+      "path": "articles/merch-dlya-byudzhetnoy-organizacii.md",
+      "title": "Мерч для бюджетной организации: что согласовать до договора",
+      "description": "Что закупщику подготовить для заказа мерча по прямому договору: изделия, постоплата, образцы, малые позиции и приёмка партии.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://merch.c-g.su/blog/preview/a0e1127bd1c7/merch-dlya-byudzhetnoy-organizacii/"
+    },
+    {
+      "slug": "merch-k-meropriyatiyu-v-srok",
+      "path": "articles/merch-k-meropriyatiyu-v-srok.md",
+      "title": "Мерч к мероприятию: как спланировать заказ, чтобы успеть к дате",
+      "description": "Как считать срок заказа мерча от даты мероприятия: размеры, макет, образец, пошив и доставка. Что сокращает переписку и где обычно теряют дни.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://merch.c-g.su/blog/preview/14620ab6b4f3/merch-k-meropriyatiyu-v-srok/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
