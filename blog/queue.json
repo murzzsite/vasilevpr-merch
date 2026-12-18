@@ -1,13 +1,8 @@
 {
   "site": "https://merch.c-g.su",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "merch-dlya-byudzhetnoy-organizacii",
-      "title": "Мерч для бюджетной организации: что согласовать до договора",
-      "date": "2026-12-18"
-    },
     {
       "slug": "merch-k-meropriyatiyu-v-srok",
       "title": "Мерч к мероприятию: как спланировать заказ, чтобы успеть к дате",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "merch-dlya-byudzhetnoy-organizacii",
+      "title": "Мерч для бюджетной организации: что согласовать до договора",
+      "url": "https://merch.c-g.su/blog/merch-dlya-byudzhetnoy-organizacii/",
+      "date": "2026-12-18"
+    },
     {
       "slug": "logotip-i-nanesenie-na-merch",
       "title": "Логотип на мерч: что прислать подрядчику и как выбрать место нанесения",
