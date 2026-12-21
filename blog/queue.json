@@ -1,15 +1,15 @@
 {
   "site": "https://merch.c-g.su",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "merch-k-meropriyatiyu-v-srok",
       "title": "Мерч к мероприятию: как спланировать заказ, чтобы успеть к дате",
+      "url": "https://merch.c-g.su/blog/merch-k-meropriyatiyu-v-srok/",
       "date": "2026-12-21"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "merch-dlya-byudzhetnoy-organizacii",
       "title": "Мерч для бюджетной организации: что согласовать до договора",
