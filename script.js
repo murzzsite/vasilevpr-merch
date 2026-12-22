@@ -242,6 +242,11 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/962Z8BE2NN'
       if (String(fd.org || '').trim()) parts.push('Организация: ' + fd.org.trim());
       if (String(fd.comment || '').trim()) parts.push('Комментарий: ' + fd.comment.trim());
       const payload = { name: fd.name.trim(), phone: fd.contact.trim(), contact: fd.contact.trim(), comment: parts.join('. ') };
+      const attribution = new URLSearchParams(location.search);
+      for (const field of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
+        const value = attribution.get(field);
+        if (value) payload[field] = value.slice(0, 100);
+      }
       btn.disabled = true; btn.textContent = 'Отправляем...';
       const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 8000);
       try {
