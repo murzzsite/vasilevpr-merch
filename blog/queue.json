@@ -9,17 +9,15 @@
       "description": "При заказе одежды ошибка в размерном ряду может обнаружиться только при выдаче тиража. Собирать размеры удобнее после выбора конкретной модели и получения её размерной таблицы.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://merch.c-g.su/blog/preview/23d13c7ee041/kak-sobrat-razmernuyu-setku-dlya-mercha/"
-    },
-    {
-      "slug": "kak-sostavit-komplekt-mercha",
-      "path": "articles/kak-sostavit-komplekt-mercha.md",
-      "title": "Корпоративный набор мерча: как составить комплект и сравнить варианты",
-      "description": "Для корпоративного мероприятия можно выбрать несколько предметов и объединить их в один набор. Чёткий состав помогает сопоставить предложения производителей и заранее предусмотреть упаковку.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://merch.c-g.su/blog/preview/1f651bf04457/kak-sostavit-komplekt-mercha/"
     }
   ],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "kak-sostavit-komplekt-mercha",
+      "title": "Корпоративный набор мерча: как составить комплект и сравнить варианты",
+      "date": "2026-12-24"
+    }
+  ],
   "published": [
     {
       "slug": "merch-k-meropriyatiyu-v-srok",
