@@ -1,17 +1,13 @@
 {
   "site": "https://merch.c-g.su",
   "updated": "2026-12-23",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "kak-sobrat-razmernuyu-setku-dlya-mercha",
-      "path": "articles/kak-sobrat-razmernuyu-setku-dlya-mercha.md",
       "title": "Как собрать размерную ведомость для корпоративной одежды",
-      "description": "При заказе одежды ошибка в размерном ряду может обнаружиться только при выдаче тиража. Собирать размеры удобнее после выбора конкретной модели и получения её размерной таблицы.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://merch.c-g.su/blog/preview/23d13c7ee041/kak-sobrat-razmernuyu-setku-dlya-mercha/"
-    }
-  ],
-  "scheduled": [
+      "date": "2026-12-27"
+    },
     {
       "slug": "kak-sostavit-komplekt-mercha",
       "title": "Корпоративный набор мерча: как составить комплект и сравнить варианты",
