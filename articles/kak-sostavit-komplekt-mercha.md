@@ -5,7 +5,7 @@ slug: "kak-sostavit-komplekt-mercha"
 h1: "Корпоративный набор мерча: как составить комплект и сравнить варианты"
 category: "Корпоративный мерч"
 keywords: []
-status: approved
+status: published
 notified: true
 date: 2026-12-24
 ---

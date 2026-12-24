@@ -1,20 +1,21 @@
 {
   "site": "https://merch.c-g.su",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "awaiting": [],
   "scheduled": [
     {
       "slug": "kak-sobrat-razmernuyu-setku-dlya-mercha",
       "title": "Как собрать размерную ведомость для корпоративной одежды",
       "date": "2026-12-27"
-    },
-    {
-      "slug": "kak-sostavit-komplekt-mercha",
-      "title": "Корпоративный набор мерча: как составить комплект и сравнить варианты",
-      "date": "2026-12-24"
     }
   ],
   "published": [
+    {
+      "slug": "kak-sostavit-komplekt-mercha",
+      "title": "Корпоративный набор мерча: как составить комплект и сравнить варианты",
+      "url": "https://merch.c-g.su/blog/kak-sostavit-komplekt-mercha/",
+      "date": "2026-12-24"
+    },
     {
       "slug": "merch-k-meropriyatiyu-v-srok",
       "title": "Мерч к мероприятию: как спланировать заказ, чтобы успеть к дате",
