@@ -5,7 +5,7 @@ slug: "kak-sobrat-razmernuyu-setku-dlya-mercha"
 h1: "Как собрать размерную ведомость для корпоративной одежды"
 category: "Корпоративный мерч"
 keywords: []
-status: approved
+status: published
 notified: true
 date: 2026-12-27
 ---
