@@ -296,11 +296,13 @@ function withChecklistSource(lead) {
       try {
         const r = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(payload)), signal: ctrl.signal });
         if (!r.ok) throw new Error('HTTP ' + r.status);
+        const receipt = await r.json();
+        if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
         msg.className = 'fm__msg ok'; msg.textContent = 'Заявка отправлена. Свяжемся с вами.';
         form.reset(); $$('.pr').forEach(c => { c.checked = false; }); qty.value = ''; paint();
       } catch (err) {
         console.warn('lead failed', err);
-        msg.textContent = 'Заявка не ушла автоматически. Позвоните: ';
+        msg.textContent = 'Не удалось подтвердить отправку. Данные остались в форме. Позвоните: ';
         const a = document.createElement('a'); a.href = 'tel:+79109395322'; a.textContent = '+7 910 939-53-22';
         msg.append(a, '.');
       } finally {
