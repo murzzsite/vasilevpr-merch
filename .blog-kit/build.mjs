@@ -229,7 +229,16 @@ function prepare(a) {
 published.forEach(prepare);
 
 function renderArticle(a, { preview = false } = {}) {
-  const { html, toc } = prepare(a);
+  const { html: sourceHtml, toc } = prepare(a);
+  let html = sourceHtml;
+  // Preserve the lead and skip an exact plain-text copy at the start of the body.
+  const intro = esc(a.fm.description || '');
+  const first = '<p>' + intro + '</p>';
+  if (intro.length >= 45 && html.startsWith(first)) html = html.slice(first.length).trimStart();
+  if (!preview && a.slug === "kak-sobrat-razmernuyu-setku-dlya-mercha") {
+    const heading = "<h2 id=\"3-zapishite-kolichestvennye-itogi\">";
+    html = html.replace(heading, () => "<p><a download href=\"/paket/instrumenty/creative-razmery.xlsx\"><strong>Скачать ведомость по филиалам и размерам (Excel)</strong></a></p>\n<p>Для каждой модели и цвета сделайте копию листа. Отведите по строке на филиал, а запас укажите отдельно. В строке «Заявки минус тираж» проверьте каждый размер. Например, если не хватает двух M и есть две лишние L, общее количество всё равно совпадёт.</p>\n" + heading);
+  }
   const rt = a.fm.reading_time;
   const url = `${SITE}/blog/${a.slug}/`;
   const h1 = a.fm.h1 || a.fm.title;
